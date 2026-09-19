@@ -1,1 +1,33 @@
-www.hlalele.com
+<svg width="100%" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .glyph { font-size: 22px; }
+    .title { fill:gold; font-size:16px; font-weight:bold; }
+    .fix { fill:#fff; font-size:12px; }
+    .box { fill:#1a1a40; stroke:gold; stroke-width:2; }
+  </style>
+  
+  <!-- 🌿 Rhythm Tasks -->
+  <rect x="20" y="40" width="140" height="100" class="box"/>
+  <text x="90" y="30" text-anchor="middle" class="title">🌿 Rhythm</text>
+  <text x="30" y="70" class="fix">Missing in Google → Check Date</text>
+  
+  <!-- 🔮 Prestige Ceremonies -->
+  <rect x="180" y="40" width="140" height="100" class="box"/>
+  <text x="250" y="30" text-anchor="middle" class="title">🔮 Prestige</text>
+  <text x="190" y="70" class="fix">No glyph in Outlook → Add condition</text>
+  
+  <!-- 📜 Documentation Scrolls -->
+  <rect x="340" y="40" width="140" height="100" class="box"/>
+  <text x="410" y="30" text-anchor="middle" class="title">📜 Scrolls</text>
+  <text x="350" y="70" class="fix">Wrong color → Map to Yellow</text>
+  
+  <!-- ✨ Seals -->
+  <rect x="500" y="40" width="140" height="100" class="box"/>
+  <text x="570" y="30" text-anchor="middle" class="title">✨ Seals</text>
+  <text x="510" y="70" class="fix">Archive Note missing → Map to Description</text>
+  
+  <!-- 🕊️ Archive Acts -->
+  <rect x="660" y="40" width="120" height="100" class="box"/>
+  <text x="720" y="30" text-anchor="middle" class="title">🕊️ Archive</text>
+  <text x="670" y="70" class="fix">Duplicate loop → Add source filter</text>
+</svg>
